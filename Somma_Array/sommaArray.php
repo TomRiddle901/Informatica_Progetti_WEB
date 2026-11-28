@@ -5,3 +5,15 @@
     for ($i = 0; $i < array_count_values($arrayNumeri); $i++){
         $somma += $arrayNumeri[$i];
     }
+?>
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Somma Array</title>
+</head>
+<body>
+
+</body>
+</html>
