@@ -15,7 +15,7 @@
 </head>
 <body>
     <h1>Somma Array</h1>
-    Somma dei numeri presente nell'array:<br>
-    <?php echo $somma; ?>
+    Somma dei numeri presenti nell'array:<br>
+    <b><?php echo $somma; ?></b>
 </body>
 </html>
