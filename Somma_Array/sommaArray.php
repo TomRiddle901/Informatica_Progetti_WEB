@@ -14,6 +14,8 @@
     <title>Somma Array</title>
 </head>
 <body>
-
+    <h1>Somma Array</h1>
+    Somma dei numeri presente nell'array:<br>
+    <?php echo $somma; ?>
 </body>
 </html>
