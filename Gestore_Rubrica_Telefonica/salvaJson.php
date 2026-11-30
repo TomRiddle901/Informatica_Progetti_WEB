@@ -41,7 +41,9 @@
                 echo "<p style='color: #ff6e00'>L'utente da te inserito esiste già</p>";
             }else{
                 // Aggiunglo all'elenco se l'utente non esiste
-
+                $datiDecodificati[] = $datiJson;
+                $jsonFormattato = json_encode($datiDecodificati, JSON_PRETTY_PRINT);
+                file_put_contents("rubrica.json", $jsonFormattato);
             }
         }
     ?>
