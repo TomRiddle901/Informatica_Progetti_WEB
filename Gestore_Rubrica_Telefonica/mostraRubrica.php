@@ -6,12 +6,13 @@
 </head>
 <body>
     <h1>Rubrica Telefonica</h1>
-    <nav>
-        <ul>
-            <?php
-
-            ?>
-        </ul>
-    </nav>
+    <table>
+        <tr>
+            <th>Nome</th>
+            <th>Cognome</th>
+            <th>Numero di Telefono</th>
+            <th>Email</th>
+        </tr>
+    </table>
 </body>
 </html>
