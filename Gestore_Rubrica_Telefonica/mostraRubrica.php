@@ -11,6 +11,11 @@
 </head>
 <body>
     <h1>Rubrica Telefonica</h1>
+    <?php
+        if (!isset($jsonDecodificato)){
+            echo "<p style='color: #ff0000'>Errore nella lettura del file <code>rubrica.json</code></p>";
+        }
+    ?>
     <table>
         <tr>
             <th>Nome</th>
