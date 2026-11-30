@@ -4,6 +4,13 @@ Lista di tutti i link delle pagine localhost esistnti (files .conf)
 
 ---
 
+### Gestore Rubrica Telefonica
+Link: http://gestoreRubricaTelefonica.localhost
+File conf:
+```bash
+/etc/httpd/conf.d/gestoreRubricaTelefonica.conf
+```
+
 ### Somma degli array
 Link: http://somma_array.localhost
 File conf:
