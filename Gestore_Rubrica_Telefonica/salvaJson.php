@@ -20,15 +20,21 @@
         // Controllo dell'esistenza dei dati nel json
         if (file_exists("rubrica.json")){
             $utenteEsiste = false;
-            $contenutoJson = file_get_contents("rubrica.json");
-
-            $datiDecodificati = json_decode($contenutoJson);
+            $contenutoJson = file_get_contents("rubrica.json"); // Prende il contenuto del file json
+            $datiDecodificati = json_decode($contenutoJson); // Decodifica il file json
 
             for ($i = 0; $i < sizeof($datiDecodificati); $i++){
                 if ($datiDecodificati['nome'] == $nome && $datiDecodificati['cognome'] == $cognome &&
                 $datiDecodificati['numeroTelefono'] == $numeroTelefono && $datiDecodificati['email'] == $email){
                     $utenteEsiste = true;
                 }
+            }
+
+            if ($utenteEsiste){
+                echo "<p style='color: #ff6e00'>L'utente da te inserito esiste già</p>";
+            }else{
+                // Aggiunglo all'elenco se l'utente non esiste
+
             }
         }
     ?>
