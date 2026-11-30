@@ -23,7 +23,7 @@
         <button type="submit" id="inviaInformazioni">Aggiungi numero</button>
     </form>
 
-    <button type="button" id="mostrRubrica" onclick="window.location.href'mostraRubrica.php">
+    <button type="button" id="mostrRubrica" onclick="window.location.href = 'mostraRubrica.php">
         Mostra Rubrica Telefonica
     </button>
 </body>

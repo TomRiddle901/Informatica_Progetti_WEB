@@ -63,6 +63,8 @@
         }
     ?>
 
-    <button type="button" id="tornaIndietroBtn" onclick="window.location.href = 'index.php'">Torna Indietro</button>
+    <button type="button" id="tornaIndietroBtn" onclick="window.location.href = 'index.php'">
+        Torna Indietro
+    </button>
 </body>
 </html>
