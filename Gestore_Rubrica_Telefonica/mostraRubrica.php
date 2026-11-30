@@ -34,8 +34,8 @@
         ?>
     </table><br>
 
-    <button type="button" id="tornaIndietroBtn" onclick="window.location.href = 'index.php'">
-        Torna indietro
-    </button>
+    <a href="index.php">
+        <button type="button" id="tornaIndietroBtn">Torna indietro</button>
+    </a>
 </body>
 </html>
