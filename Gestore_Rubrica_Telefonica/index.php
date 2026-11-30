@@ -6,5 +6,9 @@
 </head>
 <body>
     <h1>Gestore Rubrica Telefonica</h1>
+
+    <form id="formRubrica" method="post" action="salvaJson.php">
+
+    </form>
 </body>
 </html>
