@@ -38,8 +38,8 @@
             $datiDecodificati = json_decode($contenutoJson, true); // Decodifica il file json
 
             for ($i = 0; $i < sizeof($datiDecodificati); $i++){
-                if ($datiDecodificati['nome'] == $nome && $datiDecodificati['cognome'] == $cognome ||
-                $datiDecodificati['numeroTelefono'] == $numeroTelefono || $datiDecodificati['email'] == $email){
+                if ($datiDecodificati[$i]['nome'] == $nome && $datiDecodificati[$i]['cognome'] == $cognome ||
+                $datiDecodificati[$i]['numeroTelefono'] == $numeroTelefono || $datiDecodificati[$i]['email'] == $email){
                     $utenteEsiste = true;
                 }
             }
