@@ -28,7 +28,7 @@
         if (file_exists("rubrica.json")){
             $utenteEsiste = false;
             $contenutoJson = file_get_contents("rubrica.json"); // Prende il contenuto del file json
-            $datiDecodificati = json_decode($contenutoJson); // Decodifica il file json
+            $datiDecodificati = json_decode($contenutoJson, true); // Decodifica il file json
 
             for ($i = 0; $i < sizeof($datiDecodificati); $i++){
                 if ($datiDecodificati['nome'] == $nome && $datiDecodificati['cognome'] == $cognome &&
