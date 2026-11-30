@@ -62,5 +62,7 @@
             echo "<p style='color: #00cb12'>Utente inserito correttamente</p>";
         }
     ?>
+
+    <button type="button" id="tornaIndietroBtn" onclick="window.location.href = 'index.php'">Torna Indietro</button>
 </body>
 </html>
