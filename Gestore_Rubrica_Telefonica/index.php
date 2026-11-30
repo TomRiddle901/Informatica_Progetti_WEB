@@ -19,6 +19,8 @@
 
         <label for="inputEmail" id="inputEmailLbl">Email: </label>
         <input type="email" id="inputEmail" name="inputEmail" required><br>
+
+        <button type="submit" id="inviaInformazioni">Aggiungi numero</button>
     </form>
 </body>
 </html>
