@@ -14,7 +14,6 @@
             echo "<p style='color: #ff0000'>Errore nella lettura del file <code>rubrica.json</code></p>";
             echo "<p style='color: #ff0000'>Il file vuoto o inesistente</p>";
         }
-
     ?>
     <table>
         <tr>
@@ -23,6 +22,16 @@
             <th>Numero di Telefono</th>
             <th>Email</th>
         </tr>
+        <?php
+            for ($i = 0; $i < sizeof($jsonDecodificato); $i++){
+                echo "<tr>";
+                echo "<th>$jsonDecodificato[$i]['nome']</th>";
+                echo "<th>$jsonDecodificato[$i]['cognome']</th>";
+                echo "<th>$jsonDecodificato[$i]['numeroTelefono']</th>";
+                echo "<th>$jsonDecodificato[$i]['email']</th>";
+                echo "</tr>";
+            }
+        ?>
     </table>
 </body>
 </html>
