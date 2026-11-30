@@ -1,12 +1,6 @@
 {
     "nome": "Test",
-    "cognome": "JSON",
+    "cognome": "Php",
     "numeroTelefono": "1234567890",
-    "email": "testemail@test.it",
-    "0": {
-        "nome": "Test",
-        "cognome": "Php",
-        "numeroTelefono": "1234567890",
-        "email": "testemail@test.it"
-    }
+    "email": "testemail@test.it"
 }
