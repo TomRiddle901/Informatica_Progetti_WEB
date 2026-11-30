@@ -3,6 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <title>Info Salvataggio Dati</title>
+    <style>
+        p{
+            font-size: 16px;
+        }
+    </style>
+
 </head>
 <body>
     <?php
