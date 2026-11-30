@@ -45,6 +45,9 @@
                 $jsonFormattato = json_encode($datiDecodificati, JSON_PRETTY_PRINT);
                 file_put_contents("rubrica.json", $jsonFormattato);
             }
+        }else{
+            $jsonFormattato = json_encode($datiJson, JSON_PRETTY_PRINT);
+            file_put_contents("rubrica.json", $jsonFormattato);
         }
     ?>
 </body>
