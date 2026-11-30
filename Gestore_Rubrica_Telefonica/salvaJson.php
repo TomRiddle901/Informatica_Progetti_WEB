@@ -15,7 +15,14 @@
         // Controllo corretto passaggio dei dati
         if (!isset($nome) && !isset($cognome) && !isset($numeroTelefono) && !isset($email)){
             echo "<p style='color: #ff0000'>Errore: i dati non sono stati ricevuti correttamente</p>";
+            exit(1);
         }
+
+        // Crea un array di dati per il file json
+        $datiJson = ["nome" => $nome,
+                    "cognome" => $cognome,
+                    "numeroTelefono" => $numeroTelefono,
+                    "email" => $email];
 
         // Controllo dell'esistenza dei dati nel json
         if (file_exists("rubrica.json")){
