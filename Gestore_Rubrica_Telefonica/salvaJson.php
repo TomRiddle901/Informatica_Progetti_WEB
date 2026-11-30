@@ -11,6 +11,7 @@
 
 </head>
 <body>
+    <h1>Info Salvataggio Dati</h1>
     <?php
         // Salvataggio dei dati ricevuti dal form
         $nome = $_POST["inputNome"];
