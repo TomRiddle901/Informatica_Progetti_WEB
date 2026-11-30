@@ -8,7 +8,17 @@
     <h1>Gestore Rubrica Telefonica</h1>
 
     <form id="formRubrica" method="post" action="salvaJson.php">
+        <label for="inputNome" id="inputNomeLbl">Nome: </label>
+        <input type="text" id="inputNome" name="inputNome" required><br>
 
+        <label for="inputCognome" id="inputCognomeLbl">Cognome: </label>
+        <input type="text" id="inputCognome" name="inputCognome" required><br>
+
+        <label for="inputNumeroTelefono" id="inputNumeroTelefonoLbl">Numero di telefono: </label>
+        <input type="tel" id="inputNumeroTelefono" name="inputNumeroTelefono" required><br>
+
+        <label for="inputEmail" id="inputEmailLbl">Email: </label>
+        <input type="email" id="inputEmail" name="inputEmail" required><br>
     </form>
 </body>
 </html>
