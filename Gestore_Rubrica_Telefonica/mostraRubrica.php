@@ -1,3 +1,8 @@
+<?php
+    $json = file_get_contents("rubrica.json");
+    $jsonDecodificato = json_decode($json, true);
+?>
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
