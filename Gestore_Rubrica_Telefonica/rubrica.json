@@ -1,24 +1,18 @@
 {
     "nome": "Test",
-    "cognome": "Php",
+    "cognome": "JSON",
     "numeroTelefono": "1234567890",
     "email": "testemail@test.it",
     "0": {
         "nome": "Test",
-        "cognome": "aaaaaa",
-        "numeroTelefono": "234567890",
+        "cognome": "aaaa",
+        "numeroTelefono": "2345678901",
         "email": "as@as.it"
     },
     "1": {
         "nome": "Test",
-        "cognome": "aaaaaa",
-        "numeroTelefono": "234567890",
-        "email": "as@as.it"
-    },
-    "2": {
-        "nome": "Test",
-        "cognome": "aaaaaa",
-        "numeroTelefono": "234567890",
+        "cognome": "aaaa",
+        "numeroTelefono": "2345678901",
         "email": "as@as.it"
     }
 }
