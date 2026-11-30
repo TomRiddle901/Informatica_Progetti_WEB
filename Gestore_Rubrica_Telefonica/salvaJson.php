@@ -44,10 +44,15 @@
                 $datiDecodificati[] = $datiJson;
                 $jsonFormattato = json_encode($datiDecodificati, JSON_PRETTY_PRINT);
                 file_put_contents("rubrica.json", $jsonFormattato);
+
+                echo "<p style='color: #00cb12'>Utente inserito correttamente</p>";
             }
         }else{
             $jsonFormattato = json_encode($datiJson, JSON_PRETTY_PRINT);
             file_put_contents("rubrica.json", $jsonFormattato);
+
+            echo "<p style='color: #00cb12'>Rubrica creata correttamente</p>";
+            echo "<p style='color: #00cb12'>Utente inserito correttamente</p>";
         }
     ?>
 </body>
